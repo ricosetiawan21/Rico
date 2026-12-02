@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MixuePOS GUI (JavaFX)",
+            "request": "launch",
+            "mainClass": "App",
+            "vmArgs": "--module-path \"C:\\Users\\Wira\\javafx\\javafx-sdk-27\\lib\" --add-modules javafx.controls,javafx.fxml --enable-native-access=javafx.graphics"
+        },
+        {
+            "type": "java",
+            "name": "MixuePOS CLI",
+            "request": "launch",
+            "mainClass": "App",
+            "args": ["--cli"],
+            "console": "integratedTerminal"
+        }
+    ]
+}

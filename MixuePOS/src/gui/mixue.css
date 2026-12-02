@@ -1,0 +1,171 @@
+.root {
+    -fx-font-family: "Segoe UI", "Inter", system-ui, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #FAF7F5;
+}
+
+.mixue-header {
+    -fx-background-color: linear-gradient(to right, #D31324, #E60012);
+    -fx-padding: 12 20 12 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.16), 8, 0, 0, 2);
+}
+
+.mixue-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.mixue-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #FFE4E6;
+}
+
+.badge-db {
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+    -fx-text-fill: #FFFFFF;
+    -fx-padding: 5 10 5 10;
+    -fx-background-radius: 14;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.badge-kasir {
+    -fx-background-color: #FFF3CD;
+    -fx-text-fill: #7A4B00;
+    -fx-padding: 5 12 5 12;
+    -fx-background-radius: 14;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.card-pane {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10;
+    -fx-border-color: #EADFD9;
+    -fx-border-radius: 10;
+    -fx-padding: 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.04), 6, 0, 0, 1);
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1F2937;
+}
+
+.stat-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10;
+    -fx-border-color: #F3D5D8;
+    -fx-border-radius: 10;
+    -fx-padding: 12 16 12 16;
+}
+
+.stat-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #6B7280;
+    -fx-font-weight: bold;
+}
+
+.stat-value {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #D31324;
+}
+
+.btn-primary {
+    -fx-background-color: #E60012;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+.btn-primary:hover {
+    -fx-background-color: #C2000F;
+}
+
+.btn-secondary {
+    -fx-background-color: #F3F4F6;
+    -fx-text-fill: #1F2937;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7;
+    -fx-border-color: #D1D5DB;
+    -fx-border-radius: 7;
+    -fx-padding: 7 14 7 14;
+    -fx-cursor: hand;
+}
+.btn-secondary:hover {
+    -fx-background-color: #E5E7EB;
+}
+
+.btn-success {
+    -fx-background-color: #16A34A;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7;
+    -fx-padding: 9 16 9 16;
+    -fx-cursor: hand;
+}
+.btn-success:hover {
+    -fx-background-color: #15803D;
+}
+
+.btn-danger {
+    -fx-background-color: #DC2626;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7;
+    -fx-padding: 7 14 7 14;
+    -fx-cursor: hand;
+}
+.btn-danger:hover {
+    -fx-background-color: #B91C1C;
+}
+
+.btn-filter {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #374151;
+    -fx-border-color: #E5E7EB;
+    -fx-border-radius: 16;
+    -fx-background-radius: 16;
+    -fx-padding: 5 14 5 14;
+    -fx-cursor: hand;
+}
+.btn-filter:selected {
+    -fx-background-color: #E60012;
+    -fx-text-fill: white;
+    -fx-border-color: #E60012;
+    -fx-font-weight: bold;
+}
+
+.total-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #D31324;
+}
+
+.status-bar {
+    -fx-background-color: #F3ECE8;
+    -fx-padding: 6 16 6 16;
+    -fx-border-color: #E5DDD8;
+    -fx-border-width: 1 0 0 0;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #F3ECE8;
+}
+.tab-pane .tab {
+    -fx-background-color: transparent;
+    -fx-padding: 8 16 8 16;
+}
+.tab-pane .tab:selected {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E60012;
+    -fx-border-width: 0 0 3 0;
+}
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #D31324;
+    -fx-font-weight: bold;
+}
